@@ -7,8 +7,8 @@ Jellyfin server the user types in; it contains no content of its own.
 How to test:
 
 1. Launch the app. On the first screen enter the server address of Jellyfin's public demo server:
-   `https://demo.jellyfin.org/stable` (TODO: verify the demo server still accepts the user `demo` with an empty
-   password; if not, use the credentials shown on https://demo.jellyfin.org).
+   `https://demo.jellyfin.org/stable`, user `demo`, empty password (verified 2026-12-31: login returns HTTP 200;
+   credentials are listed on https://demo.jellyfin.org).
 2. Sign in, open a library, start playback. Use the window handles to resize the panel (minimum 800×450 dp).
 3. The app needs a network connection; there is no account, purchase, ad or social feature.
 
