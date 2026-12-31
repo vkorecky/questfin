@@ -40,7 +40,7 @@ need("com.oculus.supportedDevices" in tree and "quest3" in tree, "com.oculus.sup
 need("minWidth" in tree and "defaultWidth" in tree, "activity <layout> missing")
 need(len(re.findall(r"resizeableActivity", tree)) == 1, "resizeableActivity present more than once")
 need(certs.startswith("Verifies"), "APK signature does not verify")  # apksigner also exits non-zero
-sha = re.search(r"Signer #1 certificate SHA-256 digest: ([0-9a-f]+)", certs)
+sha = re.search(r"certificate SHA-256 digest: ([0-9a-f]+)", certs)
 need(sha, "cannot read signing certificate")
 pin = os.environ.get("EXPECTED_CERT_SHA256", "").strip().lower()
 if pin:
@@ -48,6 +48,7 @@ if pin:
 need("Android Debug" not in certs, "signed with a debug key")
 
 if errors:
+    print("apksigner output was:\n" + certs)
     print("VERIFY FAILED:\n - " + "\n - ".join(errors))
     sys.exit(1)
 print(f"verify ok: {apk} cert={sha.group(1)}")
