@@ -8,8 +8,8 @@ the Dashboard's cropping tool and error messages are authoritative — TODO: con
 |---|---|---|
 | App icon | 512×512 PNG, square corners, no transparency; keep art inside the 392×392 centre | `store/assets/icon.png` — the upstream Jellyfin icon (512×512 RGB, no alpha), used on the owner's decision; TODO: check the 392×392 safe area in the Dashboard preview |
 | Cover art (square, landscape, portrait, hero) | exact app title on each branded asset, no other larger text | done 2027-01-01 — `cover-2560x1440.png` (the Dashboard crops square 1440×1440 and portrait 1008×1440 from it) and `hero-3000x900.png`; both sit inside the Dashboard's safe zones |
-| Screenshots | 5 unique, 16:9, 2560×1440 PNG taken inside the app, no overlaid text | done — five headset captures on the demo server, **not in this repository** (they show the owner's room) |
-| Trailer | optional: 16:9 MP4, H.264/AAC, 1080p–2k, 30 s – 2 min; **a trailer also needs a cover image** (24-bit PNG 2560×1440) or the *Assets* step stays incomplete and *Submit for Review* is blocked | done — 84.8 s recording, **not in this repository** (70 MB); the cover image is one of the screenshots |
+| Screenshots | 5 unique, 16:9, 2560×1440 PNG taken inside the app, no overlaid text | done — five headset captures on the demo server, in `store/assets/screenshots/` (`screenshot-01..05.png`, 2560×1440, no alpha); they are public on the Store page anyway |
+| Trailer | optional: 16:9 MP4, H.264/AAC, 1080p–2k, 30 s – 2 min; **a trailer also needs a cover image** (24-bit PNG 2560×1440) or the *Assets* step stays incomplete and *Submit for Review* is blocked | done — 84.8 s recording, **not in this repository** (70 MB, MOV re-wrapped to MP4 without re-encoding); the required cover image is `screenshots/screenshot-02.png` |
 | Spatialized tile (optional) | 512×512 and 180×180; background flat and opaque, foreground transparent with the logo inside the safe area (392 px and 138 px) | done — `tile-background-*.png`, `tile-foreground-*.png` |
 | Logo | optional, transparent 32-bit PNG | skip |
 | Privacy policy URL | mandatory even for a free app | `privacy-policy.md` once published |
